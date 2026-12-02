@@ -124,7 +124,7 @@
           "User-Agent":conf['defaultUserAgent'],
           "Authorization":"Bearer " + this.accessToken,
           "x-aspose-client":"aspose.html-cloud nodejs sdk",
-          "x-aspose-client-version":"22.12.1"
+          "x-aspose-client-version":"26.12.1"
       };
   };
 
