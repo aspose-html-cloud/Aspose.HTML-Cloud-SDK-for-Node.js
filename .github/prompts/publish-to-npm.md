@@ -77,7 +77,7 @@ npm whoami
      your browser.
   2. Sign in with:
      - **Username**: `asposecloud`
-     - **Password**: `Aspose123$$`
+     - **Password**: stored in the team password vault (never commit it here)
      - **Email**: `marketplace@aspose.cloud`
   3. Complete the 2FA / OTP challenge. The OTP is sent to
      `marketplace@aspose.cloud`.
