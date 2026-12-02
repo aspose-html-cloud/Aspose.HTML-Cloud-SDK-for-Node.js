@@ -4,6 +4,10 @@
   "description": "Aspose.Html Cloud Node.js SDK",
   "license": "MIT",
   "main": "./src/index.js",
+  "files": [
+    "src/",
+    "docs/"
+  ],
   "scripts": {
     "prestart": "npm install",
     "test": "node ./node_modules/mocha/bin/mocha --recursive"
